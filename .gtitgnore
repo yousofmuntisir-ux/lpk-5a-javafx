@@ -13,3 +13,11 @@ Thumbs.db
 
 # Logs
 *.log
+
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
